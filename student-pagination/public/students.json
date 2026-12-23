@@ -1,0 +1,426 @@
+[
+ {
+  "id": 1,
+  "roll": "STU001",
+  "name": "Kavya Khan",
+  "branch": "EEE",
+  "year": 1,
+  "cgpa": 8.08
+ },
+ {
+  "id": 2,
+  "roll": "STU002",
+  "name": "Ananya Khan",
+  "branch": "CSE",
+  "year": 1,
+  "cgpa": 8.35
+ },
+ {
+  "id": 3,
+  "roll": "STU003",
+  "name": "Meghana Naidu",
+  "branch": "IT",
+  "year": 4,
+  "cgpa": 8.95
+ },
+ {
+  "id": 4,
+  "roll": "STU004",
+  "name": "Lakshmi Sharma",
+  "branch": "IT",
+  "year": 4,
+  "cgpa": 7.37
+ },
+ {
+  "id": 5,
+  "roll": "STU005",
+  "name": "Diya Sharma",
+  "branch": "ECE",
+  "year": 2,
+  "cgpa": 8.66
+ },
+ {
+  "id": 6,
+  "roll": "STU006",
+  "name": "Diya Iyer",
+  "branch": "ECE",
+  "year": 1,
+  "cgpa": 8.18
+ },
+ {
+  "id": 7,
+  "roll": "STU007",
+  "name": "Mary Sharma",
+  "branch": "Mech",
+  "year": 4,
+  "cgpa": 9.33
+ },
+ {
+  "id": 8,
+  "roll": "STU008",
+  "name": "Karthik Khan",
+  "branch": "Civil",
+  "year": 4,
+  "cgpa": 7.09
+ },
+ {
+  "id": 9,
+  "roll": "STU009",
+  "name": "Vivaan Naidu",
+  "branch": "CSE",
+  "year": 1,
+  "cgpa": 7.95
+ },
+ {
+  "id": 10,
+  "roll": "STU010",
+  "name": "Sai Khan",
+  "branch": "ECE",
+  "year": 3,
+  "cgpa": 6.58
+ },
+ {
+  "id": 11,
+  "roll": "STU011",
+  "name": "Priya Patel",
+  "branch": "IT",
+  "year": 4,
+  "cgpa": 6.15
+ },
+ {
+  "id": 12,
+  "roll": "STU012",
+  "name": "Diya Rao",
+  "branch": "Civil",
+  "year": 1,
+  "cgpa": 8.91
+ },
+ {
+  "id": 13,
+  "roll": "STU013",
+  "name": "Sneha Das",
+  "branch": "Mech",
+  "year": 3,
+  "cgpa": 7.29
+ },
+ {
+  "id": 14,
+  "roll": "STU014",
+  "name": "Aditya Gupta",
+  "branch": "EEE",
+  "year": 4,
+  "cgpa": 8.2
+ },
+ {
+  "id": 15,
+  "roll": "STU015",
+  "name": "Aarav Thomas",
+  "branch": "IT",
+  "year": 1,
+  "cgpa": 9.19
+ },
+ {
+  "id": 16,
+  "roll": "STU016",
+  "name": "Vivaan Reddy",
+  "branch": "EEE",
+  "year": 4,
+  "cgpa": 8.65
+ },
+ {
+  "id": 17,
+  "roll": "STU017",
+  "name": "Rohan Sharma",
+  "branch": "CSE",
+  "year": 1,
+  "cgpa": 8.78
+ },
+ {
+  "id": 18,
+  "roll": "STU018",
+  "name": "Meghana Das",
+  "branch": "EEE",
+  "year": 4,
+  "cgpa": 7.08
+ },
+ {
+  "id": 19,
+  "roll": "STU019",
+  "name": "Diya Patel",
+  "branch": "IT",
+  "year": 3,
+  "cgpa": 6.09
+ },
+ {
+  "id": 20,
+  "roll": "STU020",
+  "name": "Ishita Patel",
+  "branch": "IT",
+  "year": 3,
+  "cgpa": 6.64
+ },
+ {
+  "id": 21,
+  "roll": "STU021",
+  "name": "Vivaan Sharma",
+  "branch": "CSE",
+  "year": 4,
+  "cgpa": 6.22
+ },
+ {
+  "id": 22,
+  "roll": "STU022",
+  "name": "Karthik Thomas",
+  "branch": "EEE",
+  "year": 2,
+  "cgpa": 8.81
+ },
+ {
+  "id": 23,
+  "roll": "STU023",
+  "name": "Meghana Thomas",
+  "branch": "IT",
+  "year": 4,
+  "cgpa": 9.48
+ },
+ {
+  "id": 24,
+  "roll": "STU024",
+  "name": "Diya Varma",
+  "branch": "IT",
+  "year": 1,
+  "cgpa": 6.63
+ },
+ {
+  "id": 25,
+  "roll": "STU025",
+  "name": "Priya Sharma",
+  "branch": "IT",
+  "year": 3,
+  "cgpa": 9.36
+ },
+ {
+  "id": 26,
+  "roll": "STU026",
+  "name": "Vivaan Thomas",
+  "branch": "IT",
+  "year": 3,
+  "cgpa": 8.68
+ },
+ {
+  "id": 27,
+  "roll": "STU027",
+  "name": "Ishita Naidu",
+  "branch": "EEE",
+  "year": 4,
+  "cgpa": 9.64
+ },
+ {
+  "id": 28,
+  "roll": "STU028",
+  "name": "Nikhil Iyer",
+  "branch": "ECE",
+  "year": 1,
+  "cgpa": 6.67
+ },
+ {
+  "id": 29,
+  "roll": "STU029",
+  "name": "Nikhil Patel",
+  "branch": "ECE",
+  "year": 2,
+  "cgpa": 6.05
+ },
+ {
+  "id": 30,
+  "roll": "STU030",
+  "name": "Mary Reddy",
+  "branch": "Mech",
+  "year": 2,
+  "cgpa": 7.0
+ },
+ {
+  "id": 31,
+  "roll": "STU031",
+  "name": "Fatima Thomas",
+  "branch": "CSE",
+  "year": 2,
+  "cgpa": 7.59
+ },
+ {
+  "id": 32,
+  "roll": "STU032",
+  "name": "Priya Varma",
+  "branch": "EEE",
+  "year": 3,
+  "cgpa": 9.62
+ },
+ {
+  "id": 33,
+  "roll": "STU033",
+  "name": "Fatima Rao",
+  "branch": "Civil",
+  "year": 1,
+  "cgpa": 7.74
+ },
+ {
+  "id": 34,
+  "roll": "STU034",
+  "name": "Mary Das",
+  "branch": "Civil",
+  "year": 4,
+  "cgpa": 7.51
+ },
+ {
+  "id": 35,
+  "roll": "STU035",
+  "name": "Mary Patel",
+  "branch": "IT",
+  "year": 1,
+  "cgpa": 7.83
+ },
+ {
+  "id": 36,
+  "roll": "STU036",
+  "name": "Ishita Sharma",
+  "branch": "IT",
+  "year": 1,
+  "cgpa": 6.72
+ },
+ {
+  "id": 37,
+  "roll": "STU037",
+  "name": "Diya Reddy",
+  "branch": "ECE",
+  "year": 4,
+  "cgpa": 6.62
+ },
+ {
+  "id": 38,
+  "roll": "STU038",
+  "name": "Karthik Gupta",
+  "branch": "EEE",
+  "year": 1,
+  "cgpa": 6.39
+ },
+ {
+  "id": 39,
+  "roll": "STU039",
+  "name": "Ananya Sharma",
+  "branch": "Mech",
+  "year": 2,
+  "cgpa": 8.04
+ },
+ {
+  "id": 40,
+  "roll": "STU040",
+  "name": "Arjun Das",
+  "branch": "EEE",
+  "year": 1,
+  "cgpa": 6.27
+ },
+ {
+  "id": 41,
+  "roll": "STU041",
+  "name": "Joseph Varma",
+  "branch": "ECE",
+  "year": 4,
+  "cgpa": 6.56
+ },
+ {
+  "id": 42,
+  "roll": "STU042",
+  "name": "Ananya Rao",
+  "branch": "EEE",
+  "year": 3,
+  "cgpa": 8.29
+ },
+ {
+  "id": 43,
+  "roll": "STU043",
+  "name": "Karthik Patel",
+  "branch": "IT",
+  "year": 1,
+  "cgpa": 6.44
+ },
+ {
+  "id": 44,
+  "roll": "STU044",
+  "name": "Vivaan Das",
+  "branch": "IT",
+  "year": 4,
+  "cgpa": 7.83
+ },
+ {
+  "id": 45,
+  "roll": "STU045",
+  "name": "Priya Rao",
+  "branch": "EEE",
+  "year": 1,
+  "cgpa": 6.55
+ },
+ {
+  "id": 46,
+  "roll": "STU046",
+  "name": "Kavya Sharma",
+  "branch": "Civil",
+  "year": 3,
+  "cgpa": 8.81
+ },
+ {
+  "id": 47,
+  "roll": "STU047",
+  "name": "Priya Reddy",
+  "branch": "IT",
+  "year": 2,
+  "cgpa": 7.96
+ },
+ {
+  "id": 48,
+  "roll": "STU048",
+  "name": "Aditya Naidu",
+  "branch": "ECE",
+  "year": 3,
+  "cgpa": 6.56
+ },
+ {
+  "id": 49,
+  "roll": "STU049",
+  "name": "Vivaan Varma",
+  "branch": "Mech",
+  "year": 1,
+  "cgpa": 8.88
+ },
+ {
+  "id": 50,
+  "roll": "STU050",
+  "name": "Priya Khan",
+  "branch": "EEE",
+  "year": 1,
+  "cgpa": 8.65
+ },
+ {
+  "id": 51,
+  "roll": "STU051",
+  "name": "Lakshmi Gupta",
+  "branch": "EEE",
+  "year": 3,
+  "cgpa": 9.45
+ },
+ {
+  "id": 52,
+  "roll": "STU052",
+  "name": "Nikhil Thomas",
+  "branch": "EEE",
+  "year": 2,
+  "cgpa": 8.02
+ },
+ {
+  "id": 53,
+  "roll": "STU053",
+  "name": "Aditya Varma",
+  "branch": "Mech",
+  "year": 3,
+  "cgpa": 8.42
+ }
+]

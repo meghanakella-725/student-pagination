@@ -1,0 +1,15 @@
+:root { color-scheme: light dark; --ink: #17263c; --bg: #f5f8fc; --line: #c9d5e6; --accent: #1f5fbf; }
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #e6edf7; --bg: #101a2a; --line: #30415c; --accent: #3b7ddd; }
+}
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Segoe UI", system-ui, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 2rem 1rem; }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; }
+.table-wrap { overflow-x: auto; border-top: 3px solid var(--accent); }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: .6rem .75rem; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.pagination { display: flex; flex-wrap: wrap; gap: .4rem; }
+button, select { font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; padding: .35rem .7rem; cursor: pointer; }
+button.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+button:disabled { opacity: .4; cursor: default; }
+.status { text-align: center; margin-top: 4rem; }
